@@ -1,0 +1,46 @@
+[
+  {
+    "id": "full",
+    "name": "Вся тропа",
+    "distance_km": 45.0,
+    "time_days": "1–3",
+    "difficulty": "простая",
+    "start": {
+      "title": "Комарово / Вход A",
+      "lat": 0.0,
+      "lon": 0.0
+    },
+    "highlights": [
+      "сосновый бор",
+      "берега озёр"
+    ],
+    "photo": "route_full.jpg"
+  },
+  {
+    "id": "west",
+    "name": "Западная нитка",
+    "distance_km": 18.0,
+    "difficulty": "простая",
+    "start": {
+      "title": "Вход A"
+    },
+    "highlights": [
+      "виды на озёра"
+    ],
+    "photo": "route_west.jpg"
+  },
+  {
+    "id": "east",
+    "name": "Восточная нитка",
+    "distance_km": 20.0,
+    "difficulty": "простая",
+    "start": {
+      "title": "Вход B"
+    },
+    "highlights": [
+      "болотные виды",
+      "настилы"
+    ],
+    "photo": "route_east.jpg"
+  }
+]
